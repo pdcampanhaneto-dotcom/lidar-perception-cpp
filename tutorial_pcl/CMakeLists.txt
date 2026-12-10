@@ -21,6 +21,7 @@ foreach(target
     visualize_cloud
     roi_filter
     ground_removal
+    cone_detection
 )
 
     add_executable(${target} ${target}.cpp)
