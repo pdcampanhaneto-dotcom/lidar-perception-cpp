@@ -36,6 +36,11 @@ add_executable(lidar_node
     src/lidar_node.cpp
 )
 
+install(
+    DIRECTORY launch rviz scripts
+    DESTINATION share/${PROJECT_NAME}
+)
+
 ament_target_dependencies(lidar_node
     rclcpp
     sensor_msgs

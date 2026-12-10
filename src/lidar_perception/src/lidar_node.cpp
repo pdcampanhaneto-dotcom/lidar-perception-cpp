@@ -23,7 +23,7 @@ public:
         subscription_ =
             this->create_subscription<PointCloud2>(
                 "artificialLIDAR",
-                rclcpp::SensorDataQoS(),
+		rclcpp::QoS(10).reliable(),
                 std::bind(
                     &LidarNode::cloudCallback,
                     this,
