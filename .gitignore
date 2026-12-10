@@ -1,0 +1,33 @@
+# ROS 2 and CMake
+build/
+install/
+log/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
+# Dataset and generated point clouds
+data/
+*.npy
+*.pcd
+
+# Compiled executables
+/tutorial_pcl/main
+/tutorial_pcl/load_cloud
+/tutorial_pcl/visualize_cloud
+/tutorial_pcl/roi_filter
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Editors
+.vscode/
+.idea/
+
+# C++
+*.o
+*.so
+*.a
