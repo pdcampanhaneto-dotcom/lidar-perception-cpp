@@ -22,6 +22,7 @@ foreach(target
     roi_filter
     ground_removal
     cone_detection
+    lidar_pipeline
 )
 
     add_executable(${target} ${target}.cpp)
