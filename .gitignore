@@ -31,3 +31,21 @@ __pycache__/
 *.o
 *.so
 *.a
+
+# Temporary files and execution logs
+*.log
+*.bak
+*.tmp
+*~
+
+# Generated benchmark results
+/tutorial_pcl/*.csv
+/tutorial_pcl/patchwork_experiment/*.csv
+
+# Additional standalone executables
+/tutorial_pcl/ground_removal
+/tutorial_pcl/cone_detection
+/tutorial_pcl/lidar_pipeline
+
+# Windows download metadata
+*:Zone.Identifier
